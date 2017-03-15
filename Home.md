@@ -8,8 +8,9 @@ How you edit your TeX files comes down to personal preference. After a TeX compi
 Phil's recommended setup is outlined below.  
 ### 2.1. **Install [Atom](https://atom.io/)**
 ### 2.2. **Install Atom packages for LaTeX**
-> * latex *by thomasjo*
-> * language-latex *by area*
-> * linter-chktex *by nscaife*
-> * pdf-view *by izuzak*
-Compile your document using the shortcut `ctrl+alt+b`
+* latex *by thomasjo*
+* language-latex *by area*
+* linter-chktex *by nscaife*
+* pdf-view *by izuzak*
+* autocomplete-bibtex *by apcshields*
+Install these packages using the built-in tool via `Settings > Install`. Compile your document using the shortcut `ctrl+alt+b`.
