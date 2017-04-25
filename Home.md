@@ -13,4 +13,5 @@ Phil's recommended setup is outlined below.
 * linter-chktex *by nscaife*
 * pdf-view *by izuzak*
 * autocomplete-bibtex *by apcshields*
+
 Install these packages using the built-in tool via `Settings > Install`. Compile your document using the shortcut `ctrl+alt+b`.
