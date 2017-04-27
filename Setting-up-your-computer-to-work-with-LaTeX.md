@@ -1,4 +1,3 @@
-# Setting up your computer to work with LaTeX
 ## 1. **Install a TeX compiler.**  
 Install [TeXlive](http://www.tug.org/texlive/) (recommended) for use with Windows, MacOSX, or GNU/Linux.  
 You need to give your computer the tools to convert the `.TeX` files to useful documents. Like many other free & open source software, many flavors of LaTeX exist. [More LaTeX distributions may be downloaded and installed from here](http://www.tug.org/interest.html#free).
