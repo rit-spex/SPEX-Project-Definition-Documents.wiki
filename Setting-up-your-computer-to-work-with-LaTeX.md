@@ -3,7 +3,7 @@
 * To edit LaTeX code and generate PDFs from your web browser, use [ShareLaTeX.com](https://www.sharelatex.com).
 * If you are using a Mac or Linux operating system, you just need a text editor and can skip to step 2 below.
 
-###Long answer, **it depends**. 
+### Long answer, **it depends**. 
 Installing a LaTeX compiler to your personal computer not only allows you to save and edit TeX files without an internet connection, but it also gives you full control over your document and its associated files. This method is required in order to use version control such as GitHub. For individual or group SPEX projects, this is preferred.
 
 ## 1. **Install a TeX compiler.**  
