@@ -1,3 +1,10 @@
+## Do I need to install anything on my computer to use LaTeX?
+Short answer, **no**. 
+* To edit LaTeX code and generate PDFs from your web browser, use [ShareLaTeX.com](https://www.sharelatex.com).
+* If you are using a Mac or Linux operating system, you just need a text editor and can skip to step 2 below.
+
+Long answer, **it depends**. Installing a LaTeX compiler to your personal computer not only allows you to save and edit TeX files without an internet connection, but it also gives you full control over your document and its associated files. This method is required in order to use version control such as GitHub. For individual or group SPEX projects, this is preferred.
+
 ## 1. **Install a TeX compiler.**  
 Install [TeXlive](http://www.tug.org/texlive/) (recommended) for use with Windows, MacOSX, or GNU/Linux.  
 You need to give your computer the tools to convert the `.TeX` files to useful documents. Like many other free & open source software, many flavors of LaTeX exist. [More LaTeX distributions may be downloaded and installed from here](http://www.tug.org/interest.html#free).
