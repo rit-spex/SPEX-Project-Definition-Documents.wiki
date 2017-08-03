@@ -12,4 +12,33 @@ LaTeX uses several different types of files to generate a beautiful looking docu
 4. Compile the document (`ctrl+alt+b`)
 5. Rinse and repeat.
 
+## I don't have LaTeX on my computer. Can I still work on my documents?
+Yes! Don't forget that you can edit LaTeX code in any text editor. TO see the beautiful typeset results of all your coding, you have a few options:
+* Install a LaTeX compiler on your computer. ([There's a tutorial for that here.](Setting-up-your-computer-to-work-with-LaTeX))
+* Render the code online. [ShareLaTeX](https://www.sharelatex.com/) and [Overleaf](https://www.overleaf.com/) are online tools where you can render your LaTeX code in your web browser. 
+
+__Phil's opinion:__ As great as it may seem to edit your code in your browser and even use WYSIWYG (What You See Is What You Get) formatting, like Word, it quickly becomes a crutch. Editing code on your own machine and using a git repository to track changes and collaborate is by far a more robust approach to developing LaTeX documents.
+
 ## What are LaTeX packages?
+LaTeX is extensible. This means that additional functionality, shortcuts, functions, and more can be added to the base capability of LaTeX through code _packages_ that are loaded in at the top of your document.
+
+At the beginning of your `.tex` file, you should have something like this:
+```tex
+\documentclass[journal]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{multirow}
+\usepackage[flushleft]{threeparttable}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage[T1]{fontenc}
+\usepackage[pdftex,breaklinks,pdfauthor={MSD Team P17101},pdfcreator={Philip Linden},pdftitle={P17101 Arcjet Thruster}]{hyperref}
+\usepackage{nomencl}
+```
+| Phil's favorite packages | |
+| --- | --- |
+| `graphicx` | Insert and format figures. |
+| `cite` | Citations and footnotes. |
+| `siunitx` | Easy units formatting. |
+| `hyperref` | Reference URLs, footnotes, and more. Automatically injects internal links between footnotes and their references when opening a PDF in Acrobat. |
+| `booktabs` | Make beautiful tables. Be mindful of how you style tables! Use these guides: [GUIDE 1](https://www.inf.ethz.ch/personal/markusp/teaching/guides/guide-tables.pdf) [GUIDE 2](http://cs.brown.edu/about/system/managed/latex/doc/booktabs.pdf)
