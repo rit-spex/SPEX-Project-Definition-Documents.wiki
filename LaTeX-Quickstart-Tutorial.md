@@ -35,10 +35,26 @@ At the beginning of your `.tex` file, you should have something like this:
 \usepackage[pdftex,breaklinks,pdfauthor={MSD Team P17101},pdfcreator={Philip Linden},pdftitle={P17101 Arcjet Thruster}]{hyperref}
 \usepackage{nomencl}
 ```
-| Phil's favorite packages | |
+|  | Phil's favorite packages |
 | --- | --- |
 | `graphicx` | Insert and format figures. |
 | `cite` | Citations and footnotes. |
 | `siunitx` | Easy units formatting. |
 | `hyperref` | Reference URLs, footnotes, and more. Automatically injects internal links between footnotes and their references when opening a PDF in Acrobat. |
 | `booktabs` | Make beautiful tables. Be mindful of how you style tables! Use these guides: [GUIDE 1](https://www.inf.ethz.ch/personal/markusp/teaching/guides/guide-tables.pdf) [GUIDE 2](http://cs.brown.edu/about/system/managed/latex/doc/booktabs.pdf)
+
+## What is BibTeX?
+When you cite references, these citations point to entries of your bibliography. A Bib file (`.bib`) contains all the information belonging to each of your references, including reference type, year, author, title, and even URL. BibTeX is the syntax used to organize all this information.
+
+Many publications provide a citation in BibTeX format, and [Google Scholar](https://scholar.google.com/) automatically generates BibTeX citations for some publications, too. 
+
+BibTeX citations can be searched and even created at http://www.bibme.org/bibtex
+
+[Here's a detailed guide on formatting BibTeX.](https://www.economics.utoronto.ca/osborne/latex/BIBTEX.HTM)
+
+At the end of your `.tex` document, you should have something like this:
+```tex
+\bibliographystyle{IEEEtran}
+\bibliography{p17101}
+```
+Where, in this case, my document `p17101.tex` references my bibliography file `p17101.bib`
