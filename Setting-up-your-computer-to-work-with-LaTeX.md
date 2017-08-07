@@ -11,6 +11,7 @@ You need to give your computer the tools to convert the `.TeX` files to useful d
 
 Install one of the following:
 * [TeXlive](http://www.tug.org/texlive/) (recommended) for use with Windows, MacOSX, or GNU/Linux. Long install times but downloads all packages so you can use it offline.
+    * __Pro Tip__: To shorten download times, run the [Advanced Installer](https://www.tug.org/texlive/doc/texlive-common/install-lnx-main.png) and choose the _basic_ scheme. [More documentation here. See Section 3.2.2](https://www.tug.org/texlive/doc/texlive-en/texlive-en.pdf)
 * [MiKTeX](https://miktex.org/download) for use with Windows, MacOS10 or higher, or GNU/Linux. Faster and lighter install because it downloads packages on the fly. To use new packages, you'll need an internet connection.
 
 ## 2. **Configure a TeX editor.**  
