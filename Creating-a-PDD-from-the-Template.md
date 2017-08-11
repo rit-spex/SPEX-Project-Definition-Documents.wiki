@@ -1,6 +1,6 @@
 branch, clone, and other instructions fo creating a PDD from the template
 
-# How to Write a Project Definition Document (PDD)
+# How to Write a Project Definition Document (PDD) using Git and the Command Line
 
 We use Github pull requests to manage the review process for PDDs and keep an up-to-date history of all proposed projects. This guide will help you use git and github to submit a PDD for review. You will need git installed on your computer. It is available for windows, mac, and linux. There will be an alternate guide for users of the Git GUI available in the future. For tips on writing a PDD, refer to the template.
 
