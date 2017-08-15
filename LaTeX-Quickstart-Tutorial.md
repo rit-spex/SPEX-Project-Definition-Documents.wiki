@@ -13,7 +13,7 @@ LaTeX uses several different types of files to generate a beautiful looking docu
 5. Rinse and repeat.
 
 ## I don't have LaTeX on my computer. Can I still work on my documents?
-Yes! Don't forget that you can edit LaTeX code in any text editor. TO see the beautiful typeset results of all your coding, you have a few options:
+Yes! Don't forget that you can edit LaTeX code in any text editor. To see the beautiful typeset results of all your coding, you have a few options:
 * Install a LaTeX compiler on your computer. ([There's a tutorial for that here.](Setting-up-your-computer-to-work-with-LaTeX))
 * Render the code online. [ShareLaTeX](https://www.sharelatex.com/) and [Overleaf](https://www.overleaf.com/) are online tools where you can render your LaTeX code in your web browser. 
 
