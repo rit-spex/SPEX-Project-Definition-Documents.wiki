@@ -2,7 +2,7 @@
 ### How to LaTeX?
 [LaTeX Quickstart Tutorial](LaTeX-Quickstart-Tutorial) ☕️ 
 
-### how to latex pc
+### How to LaTeX on PC?
 [Setting up your computer to work with LaTeX](Setting-up-your-computer-to-work-with-LaTeX) ☕️ 👌 
 
 ### How do I make a PDD from this template?
