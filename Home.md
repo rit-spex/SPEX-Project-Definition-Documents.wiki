@@ -2,6 +2,9 @@
 ### How to LaTeX?
 [LaTeX Quickstart Tutorial](LaTeX-Quickstart-Tutorial) ☕️ 
 
+### how to latex pc
+[Setting up your computer to work with LaTeX](Setting-up-your-computer-to-work-with-LaTeX) ☕️ 👌 
+
 ### How do I make a PDD from this template?
 Start a branch of this repository, then submit a pull request when you're ready for review. [A tutorial for this can be found here](Creating-a-PDD-from-the-Template). Don't forget to assign reviewers!
 
