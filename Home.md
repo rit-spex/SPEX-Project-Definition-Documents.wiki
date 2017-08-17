@@ -1,3 +1,4 @@
+## FAQ
 ### How to LaTeX?
 [LaTeX Quickstart Tutorial](LaTeX-Quickstart-Tutorial) ☕️ 
 
