@@ -6,10 +6,12 @@
 [Setting up your computer to work with LaTeX](Setting-up-your-computer-to-work-with-LaTeX) ☕️ 👌 
 
 ### How do I make a PDD from this template?
-Start a branch of this repository, then submit a pull request when you're ready for review. [A tutorial for this can be found here](Creating-a-PDD-from-the-Template). Don't forget to assign reviewers!
+[Read this tutorial!](Creating-a-PDD-from-the-Template)
+Start a branch of this repository, then submit a pull request when you're ready for review. All this is in the tutorial.
+Don't forget to assign reviewers!
 
 ### I wrote my PDD. Now what?
-You need to submit it for review so we can make it the best that it can be. This is also covered in the [the tutorial](Creating-a-PDD-from-the-Template#make-a-new-pull-request-pr).
+You need to submit it for review so we can make it the best that it can be. This is also covered in the [the tutorial](Creating-a-PDD-from-the-Template#make-a-new-pull-request-pr) as well.
 
 ### My bibliography won't show up!
 * Make sure you've created a `.bib` file and it's properly formatted! There are examples in the COPY_THIS folder. [sample-formats.bib](https://github.com/RIT-Space-Exploration/SPEX-Standard-Proposal/blob/master/COPY_THIS/sample-formats.bib) [sample-with-examples](https://github.com/RIT-Space-Exploration/SPEX-Standard-Proposal/blob/master/COPY_THIS/sample-with-examples.bib)
