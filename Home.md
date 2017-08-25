@@ -28,6 +28,8 @@ I'm so glad you asked! [Here's a great style guide to effective and beautiful La
 
 The package `booktabs` is highly recommended. Its usage is also described in the style guide.
 
+![GIF example](https://i.imgur.com/ZY8dKpA.gif)
+
 ### Why is my linter yelling at me over periods and dashes?
 Because it matters! 
 * `-` (hyphen), `--` (en-dash) and `---` (em-dash) are actually different characters and have different uses. 
