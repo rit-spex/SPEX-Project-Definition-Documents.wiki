@@ -1,9 +1,11 @@
 # FAQ
-### How to LaTeX?
+### Where do I start?
 [LaTeX Quickstart Tutorial](LaTeX-Quickstart-Tutorial) ☕️ 
 
-### How to LaTeX on PC?
-[Setting up your computer to work with LaTeX](Setting-up-your-computer-to-work-with-LaTeX) ☕️ 👌 
+### How do I use LaTeX on my computer?
+You can work on projects in your browser via [Overleaf](https://www.overleaf.com/), no installation required. Overleaf allows you to clone projects in git straight from their interface as well.
+
+To work offline, read this: [Setting up your computer to work with LaTeX](Setting-up-your-computer-to-work-with-LaTeX) ☕️ 👌 
 
 ### How do I make a PDD from this template?
 [Read this tutorial!](Creating-a-PDD-from-the-Template)
