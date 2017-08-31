@@ -1,6 +1,6 @@
 ## Do I need to install anything on my computer to use LaTeX?
 ### Short answer, no. 
-* To edit LaTeX code and generate PDFs from your web browser, use [ShareLaTeX.com](https://www.sharelatex.com) or [Overleaf](https://www.overleaf.com/).
+* To edit LaTeX code and generate PDFs from your web browser, use [ShareLaTeX](https://www.sharelatex.com) or [Overleaf](https://www.overleaf.com/).
 * If you are using a Mac or Linux operating system, you just need a text editor and can skip to step 2 below.
 
 ### Long answer, **it depends**. 
