@@ -2,6 +2,8 @@
 ### Where do I start?
 [LaTeX Quickstart Tutorial](LaTeX-Quickstart-Tutorial) ☕️ 
 
+[Begin LaTeX in minutes](https://github.com/LewisVo/Begin-Latex-in-minutes) :fire:
+
 ### How do I use LaTeX on my computer?
 You can work on projects in your browser via [Overleaf](https://www.overleaf.com/), no installation required. Overleaf allows you to clone projects in git straight from their interface as well.
 
