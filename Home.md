@@ -26,6 +26,14 @@ You need to submit it for review so we can make it the best that it can be. This
 \bibliography{YOUR-BIB}
 ``` 
 (in this example, I have a file called `YOUR-BIB.bib` in the same directory as my `.TeX` file.)
+* Text is rendered from code into the pdf with `latex` compiler, and the references are all hooked up with the `bibtex` compiler. LaTeX needs a few passes to make everything look right. When you "build" your LaTeX project, make sure the compiler process is as follows:
+```
+latex <file>
+bibtex <file>
+latex <file>
+latex <file>
+```
+(Source: https://tex.stackexchange.com/questions/8332/undefined-citation-warnings)
 
 ### How do I make nice looking tables?
 I'm so glad you asked! [Here's a great style guide to effective and beautiful LaTeX tables](https://www.inf.ethz.ch/personal/markusp/teaching/guides/guide-tables.pdf).
